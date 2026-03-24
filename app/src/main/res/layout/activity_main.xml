@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".MainActivity">
+    <RelativeLayout
+        android:id ="@+id/start_menu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/holo_blue_dark"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/startbutton"
+        android:layout_width="240dp"
+        android:layout_height="120dp"
+        android:background="@drawable/startbutton"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <RelativeLayout
+        android:id="@+id/gamescreen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/holo_blue_light"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+        <RelativeLayout
+            android:id="@+id/sigiliu"
+            android:layout_centerInParent="true"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/staple">
+        </RelativeLayout>
+        <RelativeLayout
+            android:id= "@+id/dice"
+            android:layout_width = "60dp"
+            android:layout_height = "60dp"
+            android:background="@drawable/dice">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/box"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/box"
+            android:layout_alignBottom="@id/sigiliu"
+            android:layout_alignStart="@id/sigiliu"
+            android:layout_alignTop="@id/sigiliu"
+            android:layout_alignEnd="@id/sigiliu">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id = "@+id/starting_square_green"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/starting_square_green"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentLeft="true">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id = "@+id/starting_square_red"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/starting_square_red"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id = "@+id/starting_square_blue"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/starting_square_blue"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentLeft="true">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id = "@+id/starting_square_yellow"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/starting_square_yellow"
+            android:layout_alignParentBottom = "true"
+            android:layout_alignParentRight="true">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/pawn_green"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pawn_green"
+            android:layout_alignTop= "@id/starting_square_green"
+            android:layout_alignLeft="@id/starting_square_green">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/pawn_yellow"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pawn_yellow"
+            android:layout_alignTop= "@id/starting_square_yellow"
+            android:layout_alignLeft="@id/starting_square_yellow">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/pawn_red"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pawn_red"
+            android:layout_alignTop= "@id/starting_square_red"
+            android:layout_alignLeft="@id/starting_square_red">
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/pawn_blue"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/pawn_blue"
+            android:layout_alignTop= "@id/starting_square_blue"
+            android:layout_alignLeft="@id/starting_square_blue">
+
+        </RelativeLayout>
+        <TextView
+            android:id = "@+id/text1"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:text="1"
+            android:visibility="invisible"
+            android:layout_alignLeft="@id/box">
+
+        </TextView>
+        <TextView
+            android:id = "@+id/text2"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:text="2"
+            android:visibility="invisible"
+            android:layout_alignLeft="@id/box">
+
+        </TextView>
+        <TextView
+            android:id = "@+id/text3"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:text="3"
+            android:visibility="invisible"
+            android:layout_alignLeft="@id/box">
+
+        </TextView>
+        <TextView
+            android:id = "@+id/text4"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:text="4"
+            android:visibility="invisible"
+            android:layout_alignLeft="@id/box">
+
+        </TextView>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
